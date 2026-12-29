@@ -1,53 +1,65 @@
 # =========================
-# OS & Editor Files
+# Logs
 # =========================
-.DS_Store
-Thumbs.db
+logs
 *.log
-*.tmp
-*.bak
-*.swp
-*~
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
 # =========================
-# VS Code / IDE
+# Dependencies & build output
 # =========================
-.vscode/
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-
-# =========================
-# Browser / Cache
-# =========================
-.cache/
-*.cache
-
-# =========================
-# Local Development
-# =========================
-# If you ever add a local server or preview tools
-node_modules/
-dist/
+node_modules
+dist
+dist-ssr
 build/
 out/
-
-# =========================
-# Images & Assets (Optional – only if you have source files)
-# =========================
-# Ignore raw image sources if you keep them separate
-images/src/
-images/*.psd
-images/*.sketch
-assets/*.ai
-assets/*.fig
+*.local
+.cache/
+*.cache
 
 # =========================
 # Personal / Secrets
 # =========================
 .env
-.env.local
+.env.*
+!.env.example
 secrets/
 *.key
 *.pem
+
+# =========================
+# Editor directories and files
+# =========================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*~
+
+# =========================
+# Raw design sources
+# =========================
+images/src/
+images/*.psd
+images/*.sketch
+assets/*.ai
+assets/*.fig
