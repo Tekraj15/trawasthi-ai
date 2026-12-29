@@ -8,14 +8,41 @@ export interface WorkItem {
   description: string[];
   dateRange: string;
   mode: "On Site" | "Remote" | "Hybrid";
+  location?: string;
   tag?: string;
-  logo: string; // path to image
+  logo?: string; // path to image; initials are shown when omitted
   showLink?: boolean;
 }
 
 export const WORK_EXPERIENCE: WorkItem[] = [
   {
     id: 1,
+    company: "Anthology Research",
+    jobTitle: "ML Research Fellowship",
+    description: [
+      "Built the solutions for LLM Inference and Kernel Optimization research problems on Nvidia CUDA and Triton.",
+    ],
+    dateRange: "Oct 2026 – Dec 2026",
+    mode: "Remote",
+    location: "San Francisco, USA",
+  },
+  {
+    id: 2,
+    company: "Featherflow",
+    jobTitle: "AI Engineer (Working Student)",
+    description: [
+      "Led the design, development, and deployment of an end-to-end LLM Pipeline with a multi-agent generation pipeline in LangGraph producing 9-chapter consulting reports; cut generation time by nearly 3 times (from 27 min to 10 min) using wave-parallel orchestration and batched embeddings.",
+      "Built a two-stage advanced RAG system (with cross-encoder reranking) with per-tenant isolation, plus a grounded Deep Research pipeline using Gemini and Claude models, and human-in-the-loop (HITL) review.",
+      "Engineered an LLM-as-a-Judge evaluation framework (11 judges, 40+ deterministic checks) and dual-detector repair loop that structurally eliminated hallucinations and reclaimed 19% wasted runtime.",
+      "Instrumented self-hosted Langfuse for end-to-end LLMOps tracing (tokens, cost, latency, prompts) and halved output token consumption on complex chapters through deterministic engines.",
+      "Owned GCP infrastructure via Terraform (Cloud Run, Cloud SQL, Pub/Sub), scaling API concurrency from 1 to 5 instances with ephemeral Pub/Sub subscriptions.",
+    ],
+    dateRange: "May 2026 – Oct 2026",
+    mode: "Remote",
+    location: "Germany",
+  },
+  {
+    id: 3,
     company: "Incedo Inc",
     jobTitle: "Senior Data Engineer",
     description: [
@@ -28,7 +55,7 @@ export const WORK_EXPERIENCE: WorkItem[] = [
     logo: IncedoLogo,
   },
   {
-    id: 2,
+    id: 4,
     company: "Collabera Digital(Client - ZS Associates)",
     jobTitle: "Data Engineer",
     description: [
@@ -36,12 +63,12 @@ export const WORK_EXPERIENCE: WorkItem[] = [
       "Automated Snowflake Materialized View refresh using Stored Proc, resulting in 1.5x faster data availability.",
       "Orchestrated ETL workflows using Airflow, and automated infra provisioning with Terraform.",
     ],
-    dateRange: "January 2025 – June 2025",
+    dateRange: "July 2023 – March 2024",
     mode: "On Site",
     logo: CollaberaDigitalLogo,
   },
   {
-    id: 3,
+    id: 5,
     company: "Bungee Tech",
     jobTitle: "Data and ML Engineer",
     description: [
