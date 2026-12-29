@@ -28,7 +28,7 @@ All copy lives in `src/constants/`, so most updates don't touch components:
 | ------------------------ | ------------------------------------- |
 | `home.ts`                | Name, headline, social links, CV link |
 | `work.ts`                | Work experience (newest first)        |
-| `project.ts`             | Projects, tags and GitHub links       |
+| `project.ts`             | Project categories, projects, links   |
 | `blogs.ts`               | Blog posts                            |
 
 The About section text is in `src/components/About.tsx`. Put the CV at `public/cv.pdf`.
