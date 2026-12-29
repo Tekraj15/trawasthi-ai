@@ -1,6 +1,8 @@
 import IncedoLogo from "../assets/incedo-inc.jpg";
 import CollaberaDigitalLogo from "../assets/collabera-digital.jpeg";
 import BungeeTechLogo from "../assets/bungee-tech.jpeg";
+import AnthologyResearchLogo from "../assets/anthology-research.webp";
+import FeatherflowLogo from "../assets/featherflow.webp";
 export interface WorkItem {
   id: number;
   company: string;
@@ -25,6 +27,7 @@ export const WORK_EXPERIENCE: WorkItem[] = [
     dateRange: "Oct 2026 – Dec 2026",
     mode: "Remote",
     location: "San Francisco, USA",
+    logo: AnthologyResearchLogo,
   },
   {
     id: 2,
@@ -40,6 +43,7 @@ export const WORK_EXPERIENCE: WorkItem[] = [
     dateRange: "May 2026 – Oct 2026",
     mode: "Remote",
     location: "Germany",
+    logo: FeatherflowLogo,
   },
   {
     id: 3,
