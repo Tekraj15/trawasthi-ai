@@ -5,7 +5,7 @@ const AboutMe = () => {
   const [expanded, setExpanded] = useState(false);
 
   return (
-    <section id="about" className="pt-pt-10 max-w-5xl mx-auto px-6 ">
+    <section id="about" className="pt-10 max-w-5xl mx-auto px-6 ">
       <h2 className="text-3xl font-bold text-gray-800 mb-4">About</h2>
       <p className="text-gray-700 leading-relaxed mb-6">
         Ex - Senior Data & Machine Learning Engineer, Building Generative AI solutions (Language Model, RAG, and Computer Vision).
@@ -27,7 +27,7 @@ const AboutMe = () => {
       </button>
 
       {expanded && (
-        <div className="bg-white rounded-2xl shadow-xl p-8 animate-in fade-in slide-in-from-bottom duration-500 mt-6">
+        <div className="bg-white rounded-2xl shadow-xl p-8 motion-safe:animate-fade-in-up mt-6">
           {/* Journey */}
           <section className="mb-10">
             <h3 className="text-2xl font-bold text-gray-800 mb-4 border-b-2 border-blue-500 inline-block pb-1">

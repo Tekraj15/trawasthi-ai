@@ -1,4 +1,4 @@
-import profilePic from "../assets/tekraj.png";
+import profilePic from "../assets/tekraj.webp";
 
 import { PROFILE_INFO, SOCIAL_LINKS } from "../constants/home.ts";
 

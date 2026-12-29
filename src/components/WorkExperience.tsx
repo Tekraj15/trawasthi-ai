@@ -1,5 +1,13 @@
 import { WORK_EXPERIENCE } from "../constants/work";
 
+// "Anthology Research" -> "AR", "Featherflow" -> "F"
+const getInitials = (company: string) =>
+  company
+    .split(/\s+/)
+    .slice(0, 2)
+    .map((word) => word[0]?.toUpperCase() ?? "")
+    .join("");
+
 const WorkExperience: React.FC = () => {
   return (
     <section id="work-experience" className="pt-10 max-w-5xl mx-auto px-6 ">
@@ -9,11 +17,21 @@ const WorkExperience: React.FC = () => {
         {WORK_EXPERIENCE.map((item) => (
           <div key={item.id} className="mb-12 ml-6">
             <div className="absolute -left-10 bg-white rounded-full  border shadow-sm">
-              <img
-                src={item.logo}
-                alt={item.company}
-                className="w-10 h-10 rounded-full object-cover"
-              />
+              {item.logo ? (
+                <img
+                  src={item.logo}
+                  alt={item.company}
+                  className="w-10 h-10 rounded-full object-cover"
+                />
+              ) : (
+                <div
+                  role="img"
+                  aria-label={item.company}
+                  className="w-10 h-10 rounded-full bg-gray-800 text-white text-sm font-semibold flex items-center justify-center"
+                >
+                  {getInitials(item.company)}
+                </div>
+              )}
             </div>
 
             <div className="p-2 border rounded-xl shadow-sm bg-white relative hover:shadow-md transition">
@@ -31,7 +49,7 @@ const WorkExperience: React.FC = () => {
                   </span>
                   {/* Mode Badge */}
                   <span className="text-xs bg-gray-100 text-gray-900 px-3 py-1 rounded-md mt-3 ">
-                    {item.mode}
+                    {item.location ? `${item.location} · ${item.mode}` : item.mode}
                   </span>
                 </div>
               </div>
