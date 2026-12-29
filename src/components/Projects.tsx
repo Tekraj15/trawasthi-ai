@@ -1,5 +1,5 @@
 import { PROJECTS } from "../constants/project";
-import { Github } from "lucide-react";
+import { ExternalLink, Github } from "lucide-react";
 const Projects = () => {
   return (
     <section id="project" className="pt-10 max-w-5xl mx-auto px-6 ">
@@ -15,7 +15,7 @@ const Projects = () => {
             <h3 className="text-xl font-semibold mb-2">
               {project.title} <span className="dot text-green-500">•</span>
             </h3>
-            <ul className="mb-4 list-disc list-inside text-gray-700">
+            <ul className="mb-4 list-disc ml-5 space-y-1 text-gray-700">
               {project.description.map((desc, idx) => (
                 <li key={idx}>{desc}</li>
               ))}
@@ -30,15 +30,29 @@ const Projects = () => {
                 </span>
               ))}
             </div>
-            {project.github && (
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-blue-600 hover:underline mt-4"
-              >
-                <Github size={18} /> View on GitHub
-              </a>
+            {(project.github || project.liveUrl) && (
+              <div className="flex flex-wrap gap-6 mt-4">
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-blue-600 hover:underline"
+                  >
+                    <Github size={18} /> View on GitHub
+                  </a>
+                )}
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-blue-600 hover:underline"
+                  >
+                    <ExternalLink size={18} /> Live App
+                  </a>
+                )}
+              </div>
             )}
           </article>
         ))}
